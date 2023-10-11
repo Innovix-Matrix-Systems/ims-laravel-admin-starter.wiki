@@ -1,9 +1,12 @@
 ## Features
-
--   Role and permission-based operations
+-   Role and permission-based operations(using [Laravel-Permission](https://spatie.be/docs/laravel-permission/v5/introduction) package)
 -   User management
 -   Profile settings
 
 ## Development Features
-- Telescope
-- Laravel Debugbar
+-  [Filament PHP](https://filamentphp.com/) to quickly develop an admin panel
+-  [IMS API STARTER](https://github.com/Innovix-Matrix-Systems/ims-laravel-api-starter) features for REST API development
+
+## Debug Features
+- [Telescope](https://laravel.com/docs/10.x/telescope)
+- [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
