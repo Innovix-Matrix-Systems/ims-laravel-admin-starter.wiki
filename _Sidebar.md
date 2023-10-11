@@ -1,4 +1,4 @@
-# My menu
+# Index
 * [Home][home]
 * [features][features]
 * [Quick Start][quickstart]
