@@ -3,8 +3,16 @@
 * [features][features]
 * [Quick Start][quickstart]
 * [Admin Panel Access][adminaccess]
+* [Health Check][healthcheck]
+* [Running Test][test]
+* [Details Local Setup Guide][localguide]
+* [Extra Information's][extra]
 
 [home]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Home
 [features]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Features
 [quickstart]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Quick-Start
 [adminaccess]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Accessing-the-Admin-Panel
+[healthcheck]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/App-Health-Check
+[test]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Running-Tests
+[localguide]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Details-Guide-to-run-Locally
+[extra]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Extra-information's
