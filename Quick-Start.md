@@ -3,6 +3,11 @@
 
    Select your preferred local development tool, such as [Laragon](https://github.com/leokhoa/laragon), XAMPP, WAMP, or any other tool that suits your needs.
 
+   ### Version Requirments ###
+   - PHP version 8.1+
+   - MYSQL version 8.0+
+
+
 2. **Configure Your Environment:**
 
    Update your `.env` file with the correct database credentials.
