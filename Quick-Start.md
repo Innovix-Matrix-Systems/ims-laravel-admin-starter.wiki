@@ -1,4 +1,3 @@
-## Quick Start
 
 1. **Choose Your Local Development Tool:**
 
