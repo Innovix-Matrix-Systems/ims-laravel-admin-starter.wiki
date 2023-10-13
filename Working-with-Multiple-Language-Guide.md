@@ -1,1 +1,3 @@
-Working with Multiple Language Guide
+Elevate the accessibility and user-friendliness of this Starter Project by embracing multiple languages. With the assistance of [Filament Translations](https://filamentphp.com/docs/3.x/panels/installation#publishing-translations) and the [Laravel Lang](https://laravel-lang.com/) package, this Starter Project offers comprehensive multilingual support.
+
+So far we have 2 languages support(Bangla & English) but you can add more languages by following this guide.
