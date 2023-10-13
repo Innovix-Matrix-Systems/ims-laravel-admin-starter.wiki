@@ -33,6 +33,8 @@ php artisan lang:add es
   - [lang](#lang)
     - [en](#en)
     - [es](#es)
+    - [bn](#bn)
+       - [resources.php](#resourcephp) <--- a custom translation file
   - [public](#public)
     - [index.php](#indexphp)
   - [README.md](#readmemd)
