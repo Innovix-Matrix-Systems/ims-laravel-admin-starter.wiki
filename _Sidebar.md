@@ -5,7 +5,7 @@
 * [Admin Panel Access][adminaccess]
 * [Health Check][healthcheck]
 * [Running Test][test]
-* [Multilingual Support][multilang]
+* [Multilingual Setup Guide][multilang]
 * [Details Local Setup Guide][localguide]
 * [Extra Information's][extra]
 
