@@ -1,10 +1,10 @@
 Elevate the accessibility and user-friendliness of this Starter Project by embracing multiple languages. With the assistance of [Filament Translations](https://filamentphp.com/docs/3.x/panels/installation#publishing-translations) and the [Laravel Lang](https://laravel-lang.com/) package, this Starter Project offers comprehensive multilingual support.
 
-### Supported Languages
+## Supported Languages
 
 As of now, this Starter Project provides support for two languages: Bangla and English. However, the flexibility is built in for you to add more languages based on your project's requirements.
 
-### Getting Started
+## Getting Started
 
 To expand your project's language support, follow these steps:
 
@@ -20,14 +20,14 @@ To expand your project's language support, follow these steps:
 
    If you require custom translations for specific project-related content, you can create your own translation files and integrate them with your project.
 
-# Publishing a new language
+## Publishing a new language
 
-you can add a new language by following this command
+Adding a new language to your project is a breeze. Execute the following command to publish a new language:
 ```bash
 php artisan lang:add es
 ```
 
-# Project Directory Structure
+## Project Directory Structure
 
 - [project](#project)
   - [lang](#lang)
@@ -37,8 +37,8 @@ php artisan lang:add es
     - [index.php](#indexphp)
   - [README.md](#readmemd)
 
-Inside your language folder you can add your custom translations
-for example check this bangla translation code
+## Custom Translation
+Inside your language folder, you can add custom translations to tailor your project to specific language requirements. For example, check out this sample Bangla translation in `resources.php`:
 ```php
 <?php
 
@@ -53,8 +53,8 @@ return [
     'user.plural' => 'ব্যবহারকারীরা',
 ];
 ```
-# Using Custom Translation in Filament
-You can set the Model label and plural Label in a resource and rest of the translation will be done by Filament translations
+## Using Custom Translation in Filament
+To implement custom translations in Filament, you can set the Model label and plural Label in a resource, and the rest of the translation will be handled by Filament translations. Here's an example:
 ```php
    public static function getModelLabel(): string
     {
