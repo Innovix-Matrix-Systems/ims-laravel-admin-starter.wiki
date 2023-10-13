@@ -2,6 +2,7 @@
 -   Role and permission-based operations(using [Laravel-Permission](https://spatie.be/docs/laravel-permission/v5/introduction) package)
 -   User management
 -   Profile settings
+-   Multiple Language Support
 
 ## Development Features
 -  [Filament PHP](https://filamentphp.com/) to quickly develop an admin panel
