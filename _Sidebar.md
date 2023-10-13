@@ -5,6 +5,7 @@
 * [Admin Panel Access][adminaccess]
 * [Health Check][healthcheck]
 * [Running Test][test]
+* [Multilingual Support][multilang]
 * [Details Local Setup Guide][localguide]
 * [Extra Information's][extra]
 
@@ -14,5 +15,6 @@
 [adminaccess]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Accessing-the-Admin-Panel
 [healthcheck]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/App-Health-Check
 [test]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Running-Tests
+[multilang]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Working-with-Multiple-Language-Guide
 [localguide]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Details-Guide-to-run-Locally
 [extra]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Extra-information's
