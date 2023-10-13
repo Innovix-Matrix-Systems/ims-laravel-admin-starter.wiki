@@ -26,6 +26,7 @@ Adding a new language to your project is a breeze. Execute the following command
 ```bash
 php artisan lang:add es
 ```
+It will be installed in `lang\es` folder
 
 ## Project Directory Structure
 
