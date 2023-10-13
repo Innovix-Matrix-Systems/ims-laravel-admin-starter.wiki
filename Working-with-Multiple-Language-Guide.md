@@ -20,3 +20,50 @@ To expand your project's language support, follow these steps:
 
    If you require custom translations for specific project-related content, you can create your own translation files and integrate them with your project.
 
+# Publishing a new language
+
+you can add a new language by following this command
+```bash
+php artisan lang:add es
+```
+
+# Project Directory Structure
+
+- [project](#project)
+  - [lang](#lang)
+    - [en](#en)
+    - [es](#es)
+  - [public](#public)
+    - [index.php](#indexphp)
+  - [README.md](#readmemd)
+
+Inside your language folder you can add your custom translations
+for example check this bangla translation code
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'role'   => 'রোল',
+    'role.plural' => 'রোলগুলো',
+    'permission' => 'পার্মিশন',
+    'permission.plural' => 'পার্মিশনগুলো',
+    'user' => 'ব্যবহারকারী',
+    'user.plural' => 'ব্যবহারকারীরা',
+];
+```
+# Using Custom Translation in Filament
+You can set the Model label and plural Label in a resource and rest of the translation will be done by Filament translations
+```php
+   public static function getModelLabel(): string
+    {
+        return __('resources.user');
+    }
+    public static function getPluralLabel(): ?string
+    {
+        return __('resources.user.plural');
+    }
+```
+
+
