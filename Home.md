@@ -8,3 +8,4 @@ Unlike traditional API generators or code generators, this project simplifies th
 
 ![demo](https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/assets/25058208/87cd59fa-4e60-4e0d-bce1-af179652b2d2)
 
+![Screenshot (204)](https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/assets/25058208/0cf9106e-79d1-448f-ba54-5a046c8bad67)
