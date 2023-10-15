@@ -4,6 +4,7 @@
    Select your preferred local development tool, such as [Laragon](https://github.com/leokhoa/laragon), XAMPP, WAMP, or any other tool that suits your needs.
 
    ### Version Requirments ###
+   - Node 16+
    - PHP version 8.1+
    - MYSQL version 8.0+
 
@@ -13,6 +14,13 @@
    Update your `.env` file with the correct database credentials.
 
 3. **Install Dependencies:**
+
+    Run the following command to install required dependencies using npm and build them:
+
+    ```bash
+    npm install
+    npm run build
+    ```
 
    Run the following command to install the required dependencies using Composer:
 
