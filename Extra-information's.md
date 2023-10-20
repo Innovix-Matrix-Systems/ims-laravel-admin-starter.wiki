@@ -31,6 +31,23 @@ This change will prevent the Debugbar from collecting and displaying view data, 
 
 This project provides additional Artisan commands to simplify your workflow and enhance productivity.
 
+### Generate IDE Helper Files:
+
+Generate general IDE helper files for improved code autocompletion and navigation by running:
+
+```bash
+php artisan ide-helper:generate
+```
+
+Generate IDE model helper files without writing to model files using:
+
+```bash
+#use any one of this two commands
+php artisan ide-helper:models -N
+php artisan ide-helper:models --nowrite
+```
+
+
 ### Run PHP CS Fixer
 
 ```bash
