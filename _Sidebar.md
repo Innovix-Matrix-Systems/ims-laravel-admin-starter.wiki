@@ -16,5 +16,5 @@
 [healthcheck]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/App-Health-Check
 [test]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Running-Tests
 [multilang]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Working-with-Multiple-Language-Guide
-[localguide]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Details-Guide-to-run-Locally
+[localguide]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Running-the-Application-with-Docker-and-Laravel-Sail
 [extra]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Extra-information's
