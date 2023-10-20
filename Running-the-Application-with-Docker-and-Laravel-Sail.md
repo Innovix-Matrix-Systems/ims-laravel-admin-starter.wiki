@@ -66,6 +66,7 @@ start you container by running
 # or if you have an alias configured:
 sail up
 ```
+You can find your application is running at `http://localhost:80`
 
 6.**Running Migration and Seeder**
 To initialize the database and start with some default data, you can run migrations and seeders using the following commands:
