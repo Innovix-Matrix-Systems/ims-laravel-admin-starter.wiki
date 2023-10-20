@@ -6,7 +6,7 @@
 * [Health Check][healthcheck]
 * [Running Test][test]
 * [Multilingual Setup Guide][multilang]
-* [Details Local Setup Guide][localguide]
+* [Running With Docker Guide][localguide]
 * [Extra Information's][extra]
 
 [home]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Home
